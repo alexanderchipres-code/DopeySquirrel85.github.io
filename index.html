@@ -3,15 +3,24 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-  <title>Live With Alex</title>
+  <title>Live Stream</title>
 
   <style>
     body {
       margin: 0;
       font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
-      background: radial-gradient(circle at top, #111 0%, #000 60%);
+      background: #000;
       color: #fff;
       text-align: center;
+    }
+
+    /* Dark overlay so text stays readable */
+    body::before {
+      content: "";
+      position: fixed;
+      inset: 0;
+      background: rgba(0,0,0,0.65);
+      z-index: -1;
     }
 
     header {
@@ -23,7 +32,7 @@
       margin-bottom: 10px;
     }
 
-    p.tagline {
+    .tagline {
       color: #aaa;
       margin-bottom: 30px;
     }
@@ -39,12 +48,7 @@
 
     .live {
       background: #ff2d55;
-      color: white;
-    }
-
-    .discord {
-      background: #5865F2;
-      color: white;
+      color: #fff;
     }
 
     section {
@@ -55,7 +59,7 @@
 
     h2 {
       font-size: 2rem;
-      margin-bottom: 10px;
+      margin-bottom: 20px;
     }
 
     footer {
@@ -69,31 +73,30 @@
 <body>
 
 <header>
-  <h1>Live With Alex</h1>
-  <p class="tagline">Live streams • Clips • Community</p>
+  <h1>Live Stream</h1>
+  <p class="tagline">Live • Clips • Community</p>
 
-  <a class="btn live" href="https://www.tiktok.com/@YOURUSERNAME/live" target="_blank">
-    🔴 Watch Me Live
-  </a>
-
-  <a class="btn discord" href="https://discord.gg/YOURINVITELINK" target="_blank">
-    💬 Join the Community
+  <a class="btn live"
+     href="https://www.tiktok.com/@dopeysquirrel85/live"
+     target="_blank">
+    🔴 Watch Live on TikTok
   </a>
 </header>
 
 <section>
-  <h2>🎬 Clips</h2>
-  <p>Highlights and moments from the stream.</p>
-  <p style="color:#888;">Coming soon</p>
-</section>
+  <h2>🎬 Featured Clip</h2>
 
-<section>
-  <h2>🤝 Community</h2>
-  <p>Talk with viewers, share ideas, and connect.</p>
+  <blockquote class="tiktok-embed"
+    cite="https://www.tiktok.com/@dopeysquirrel85/video/7463760055469378847"
+    data-video-id="7463760055469378847"
+    style="max-width: 325px; margin: 0 auto;">
+  </blockquote>
+
+  <script async src="https://www.tiktok.com/embed.js"></script>
 </section>
 
 <footer>
-  © 2026 Live With Alex
+  © 2026 Live Stream
 </footer>
 
 </body>
